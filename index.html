@@ -209,8 +209,9 @@
   }
 
   .wa-float{display:inline-flex;align-items:center;gap:10px}
-  .wa-ico{flex:none}
+  .wa-ico{display:none;flex:none}
   @media(max-width:600px){
+    .wa-ico{display:block}
     .wa-float{right:16px;bottom:16px;width:58px;height:58px;padding:0;justify-content:center;border-radius:50%}
     .wa-txt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
   }
